@@ -1,0 +1,4 @@
+Transportas,Marsrutas,ReisoID,MasinosNumeris,Ilguma,Platuma,Greitis,Azimutas,ReisoPradziaMinutemis,NuokrypisSekundemis,MatavimoLaikas,MasinosTipas,KryptiesTipas,KryptiesPavadinimas,ReisoIdGTFS,IntervalasPries,IntervalasPaskui,
+Autobusai,1G,trip-001,9001,25284000,54692000,24,180,840,100,51060,KWZ,A>B,Stotis,test-trip-1,300,400,
+Troleibusai,4,trip-002,9002,25300000,54700000,0,90,830,-20,51060,KZ,B>A,"Saulėtekis, žiedas",test-trip-2,-1,500,
+Autobusai,2G,trip-003,9004,25288000,54681000,18,270,840,30,51060,KWZ,A>B,Centras,test-trip-3,300,400,
